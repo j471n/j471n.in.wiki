@@ -1,1 +1,2 @@
-This is my personal portfolio website where I've showcased many things such as projects, certificates, and others stuff which I'll explain in a moment. This wiki is just to demonstrate how you can set up your own portfolio like mine.
+* [Introduction](/j471n/j471n.in/wiki/Introduction)
+* [Setup](/j471n/j471n.in/wiki/Setup)
