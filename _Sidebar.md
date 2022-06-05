@@ -1,2 +1,2 @@
-* [Introduction](/j471n/j471n.in/wiki/Home)
+* [Introduction](/j471n/j471n.in/wiki/Introduction)
 * [Setup](/j471n/j471n.in/wiki/Setup)
